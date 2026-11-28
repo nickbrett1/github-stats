@@ -10,9 +10,9 @@
     "net": 0
   },
   "data-download": {
-    "added": 26013,
-    "deleted": 5035,
-    "net": 20978
+    "added": 22949,
+    "deleted": 4706,
+    "net": 18243
   },
   "data-download-drivers": {
     "added": 11567,
@@ -34,16 +34,16 @@
     "deleted": 32,
     "net": 1668
   },
-  "generated_at": "2026-11-27T16:42:07.467234+00:00",
+  "generated_at": "2026-11-28T15:34:19.532104+00:00",
   "genproj": {
     "added": 3704,
     "deleted": 223,
     "net": 3481
   },
   "github-stats": {
-    "added": 401,
-    "deleted": 731,
-    "net": -330
+    "added": 445,
+    "deleted": 735,
+    "net": -290
   },
   "notes-mcp": {
     "added": 1,
