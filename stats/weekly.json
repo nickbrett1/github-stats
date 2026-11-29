@@ -1,7 +1,7 @@
 {
   "circleci-stats": {
-    "added": 58,
-    "deleted": 58,
+    "added": 57,
+    "deleted": 57,
     "net": 0
   },
   "dagu-dags": {
@@ -15,9 +15,9 @@
     "net": 18243
   },
   "data-download-drivers": {
-    "added": 11567,
-    "deleted": 289,
-    "net": 11278
+    "added": 6294,
+    "deleted": 146,
+    "net": 6148
   },
   "data-sourcing-agent": {
     "added": 580,
@@ -34,16 +34,16 @@
     "deleted": 32,
     "net": 1668
   },
-  "generated_at": "2026-11-28T15:34:19.532104+00:00",
+  "generated_at": "2026-11-29T15:36:32.622926+00:00",
   "genproj": {
     "added": 3704,
     "deleted": 223,
     "net": 3481
   },
   "github-stats": {
-    "added": 445,
-    "deleted": 735,
-    "net": -290
+    "added": 433,
+    "deleted": 718,
+    "net": -285
   },
   "notes-mcp": {
     "added": 1,
