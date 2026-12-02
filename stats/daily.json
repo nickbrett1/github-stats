@@ -1,66 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-23",
-      "repos": {
-        "circleci-stats": {
-          "added": 9,
-          "deleted": 9,
-          "net": 0
-        },
-        "data-download": {
-          "added": 4578,
-          "deleted": 1807,
-          "net": 2771
-        },
-        "data-download-drivers": {
-          "added": 1363,
-          "deleted": 56,
-          "net": 1307
-        },
-        "github-stats": {
-          "added": 73,
-          "deleted": 88,
-          "net": -15
-        }
-      }
-    },
-    {
-      "date": "2026-11-24",
-      "repos": {
-        "circleci-stats": {
-          "added": 8,
-          "deleted": 8,
-          "net": 0
-        },
-        "data-download": {
-          "added": 5946,
-          "deleted": 1193,
-          "net": 4753
-        },
-        "data-download-drivers": {
-          "added": 525,
-          "deleted": 17,
-          "net": 508
-        },
-        "dbt-duckdb": {
-          "added": 2,
-          "deleted": 2,
-          "net": 0
-        },
-        "github-stats": {
-          "added": 55,
-          "deleted": 320,
-          "net": -265
-        },
-        "stripe-toddler": {
-          "added": 2,
-          "deleted": 2,
-          "net": 0
-        }
-      }
-    },
-    {
       "date": "2026-11-25",
       "repos": {
         "circleci-stats": {
@@ -224,10 +164,50 @@
           "net": 0
         }
       }
+    },
+    {
+      "date": "2026-11-30",
+      "repos": {
+        "backup-dash": {
+          "added": 830,
+          "deleted": 141,
+          "net": 689
+        },
+        "circleci-stats": {
+          "added": 7,
+          "deleted": 7,
+          "net": 0
+        },
+        "github-stats": {
+          "added": 65,
+          "deleted": 60,
+          "net": 5
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "repos": {
+        "circleci-stats": {
+          "added": 11,
+          "deleted": 11,
+          "net": 0
+        },
+        "dagu-dags": {
+          "added": 281,
+          "deleted": 6,
+          "net": 275
+        },
+        "dbt-duckdb": {
+          "added": 1,
+          "deleted": 1,
+          "net": 0
+        }
+      }
     }
   ],
-  "generated_at": "2026-11-30T19:16:47.194131+00:00",
+  "generated_at": "2026-12-02T02:37:28.840106+00:00",
   "window_days": 7,
-  "window_end": "2026-11-29",
-  "window_start": "2026-11-23"
+  "window_end": "2026-12-01",
+  "window_start": "2026-11-25"
 }

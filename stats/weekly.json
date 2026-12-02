@@ -1,28 +1,28 @@
 {
   "backup-dash": {
-    "added": 1679,
-    "deleted": 299,
-    "net": 1380
+    "added": 2509,
+    "deleted": 440,
+    "net": 2069
   },
   "circleci-stats": {
-    "added": 57,
-    "deleted": 57,
+    "added": 58,
+    "deleted": 58,
     "net": 0
   },
   "dagu-dags": {
-    "added": 3,
-    "deleted": 3,
-    "net": 0
+    "added": 284,
+    "deleted": 9,
+    "net": 275
   },
   "data-download": {
-    "added": 19274,
-    "deleted": 4325,
-    "net": 14949
+    "added": 8750,
+    "deleted": 1325,
+    "net": 7425
   },
   "data-download-drivers": {
-    "added": 4421,
-    "deleted": 99,
-    "net": 4322
+    "added": 2533,
+    "deleted": 26,
+    "net": 2507
   },
   "data-sourcing-agent": {
     "added": 579,
@@ -30,8 +30,8 @@
     "net": 504
   },
   "dbt-duckdb": {
-    "added": 2,
-    "deleted": 2,
+    "added": 1,
+    "deleted": 1,
     "net": 0
   },
   "devdash": {
@@ -39,16 +39,16 @@
     "deleted": 32,
     "net": 1668
   },
-  "generated_at": "2026-11-30T19:16:47.194131+00:00",
+  "generated_at": "2026-12-02T02:37:28.840106+00:00",
   "genproj": {
     "added": 3315,
     "deleted": 272,
     "net": 3043
   },
   "github-stats": {
-    "added": 399,
-    "deleted": 639,
-    "net": -240
+    "added": 336,
+    "deleted": 291,
+    "net": 45
   },
   "notes-mcp": {
     "added": 2,
@@ -56,11 +56,6 @@
     "net": 0
   },
   "roost": {
-    "added": 2,
-    "deleted": 2,
-    "net": 0
-  },
-  "stripe-toddler": {
     "added": 2,
     "deleted": 2,
     "net": 0
