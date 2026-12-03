@@ -1,4 +1,9 @@
 {
+  "a2a-goose": {
+    "added": 2,
+    "deleted": 2,
+    "net": 0
+  },
   "backup-dash": {
     "added": 2509,
     "deleted": 440,
@@ -10,19 +15,19 @@
     "net": 0
   },
   "dagu-dags": {
-    "added": 284,
-    "deleted": 9,
+    "added": 283,
+    "deleted": 8,
     "net": 275
   },
   "data-download": {
-    "added": 8750,
-    "deleted": 1325,
-    "net": 7425
+    "added": 4477,
+    "deleted": 584,
+    "net": 3893
   },
   "data-download-drivers": {
-    "added": 2533,
-    "deleted": 26,
-    "net": 2507
+    "added": 319,
+    "deleted": 24,
+    "net": 295
   },
   "data-sourcing-agent": {
     "added": 579,
@@ -39,20 +44,35 @@
     "deleted": 32,
     "net": 1668
   },
-  "generated_at": "2026-12-02T02:37:28.840106+00:00",
+  "devopen": {
+    "added": 3277,
+    "deleted": 4,
+    "net": 3273
+  },
+  "game-catalog": {
+    "added": 481,
+    "deleted": 16,
+    "net": 465
+  },
+  "generated_at": "2026-12-03T07:27:12.081643+00:00",
   "genproj": {
-    "added": 3315,
-    "deleted": 272,
-    "net": 3043
+    "added": 760,
+    "deleted": 163,
+    "net": 597
   },
   "github-stats": {
-    "added": 336,
-    "deleted": 291,
-    "net": 45
+    "added": 345,
+    "deleted": 305,
+    "net": 40
   },
   "notes-mcp": {
     "added": 2,
     "deleted": 2,
+    "net": 0
+  },
+  "pshelf": {
+    "added": 102,
+    "deleted": 102,
     "net": 0
   },
   "roost": {
@@ -61,13 +81,13 @@
     "net": 0
   },
   "ui-registry": {
-    "added": 882,
-    "deleted": 44,
-    "net": 838
+    "added": 263,
+    "deleted": 22,
+    "net": 241
   },
   "um790-backup": {
-    "added": 59,
+    "added": 35,
     "deleted": 28,
-    "net": 31
+    "net": 7
   }
 }
