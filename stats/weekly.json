@@ -1,38 +1,53 @@
 {
   "a2a-goose": {
-    "added": 2,
-    "deleted": 2,
-    "net": 0
+    "added": 15,
+    "deleted": 3,
+    "net": 12
   },
   "backup-dash": {
-    "added": 2509,
-    "deleted": 440,
-    "net": 2069
+    "added": 2523,
+    "deleted": 442,
+    "net": 2081
+  },
+  "bd": {
+    "added": 14,
+    "deleted": 2,
+    "net": 12
   },
   "circleci-stats": {
-    "added": 58,
-    "deleted": 58,
+    "added": 56,
+    "deleted": 56,
     "net": 0
   },
   "dagu-dags": {
-    "added": 283,
-    "deleted": 8,
+    "added": 282,
+    "deleted": 7,
     "net": 275
   },
   "data-download": {
-    "added": 4477,
-    "deleted": 584,
-    "net": 3893
+    "added": 14,
+    "deleted": 2,
+    "net": 12
   },
   "data-download-drivers": {
-    "added": 319,
-    "deleted": 24,
-    "net": 295
+    "added": 14,
+    "deleted": 2,
+    "net": 12
+  },
+  "data-scout": {
+    "added": 14,
+    "deleted": 2,
+    "net": 12
   },
   "data-sourcing-agent": {
-    "added": 579,
-    "deleted": 75,
-    "net": 504
+    "added": 14,
+    "deleted": 2,
+    "net": 12
+  },
+  "databento-discovery": {
+    "added": 14,
+    "deleted": 2,
+    "net": 12
   },
   "dbt-duckdb": {
     "added": 1,
@@ -40,54 +55,99 @@
     "net": 0
   },
   "devdash": {
-    "added": 1700,
-    "deleted": 32,
-    "net": 1668
+    "added": 14,
+    "deleted": 2,
+    "net": 12
   },
   "devopen": {
     "added": 3277,
     "deleted": 4,
     "net": 3273
   },
-  "game-catalog": {
-    "added": 481,
-    "deleted": 16,
-    "net": 465
+  "galactic-unicorn": {
+    "added": 13,
+    "deleted": 1,
+    "net": 12
   },
-  "generated_at": "2026-12-03T07:27:12.081643+00:00",
+  "galactic-unicorn-remote": {
+    "added": 13,
+    "deleted": 1,
+    "net": 12
+  },
+  "gallery": {
+    "added": 14,
+    "deleted": 2,
+    "net": 12
+  },
+  "game-catalog": {
+    "added": 716,
+    "deleted": 41,
+    "net": 675
+  },
+  "generated_at": "2026-12-04T14:53:32.478796+00:00",
   "genproj": {
-    "added": 760,
-    "deleted": 163,
-    "net": 597
+    "added": 141,
+    "deleted": 151,
+    "net": -10
   },
   "github-stats": {
     "added": 345,
-    "deleted": 305,
-    "net": 40
+    "deleted": 335,
+    "net": 10
+  },
+  "nas-reach-mcp": {
+    "added": 14,
+    "deleted": 2,
+    "net": 12
+  },
+  "netwatch-dash": {
+    "added": 13,
+    "deleted": 1,
+    "net": 12
   },
   "notes-mcp": {
-    "added": 2,
-    "deleted": 2,
-    "net": 0
+    "added": 16,
+    "deleted": 4,
+    "net": 12
   },
   "pshelf": {
-    "added": 102,
-    "deleted": 102,
-    "net": 0
+    "added": 115,
+    "deleted": 103,
+    "net": 12
+  },
+  "reader": {
+    "added": 14,
+    "deleted": 2,
+    "net": 12
   },
   "roost": {
-    "added": 2,
+    "added": 15,
+    "deleted": 3,
+    "net": 12
+  },
+  "stratechery-archive": {
+    "added": 14,
     "deleted": 2,
-    "net": 0
+    "net": 12
+  },
+  "stratechery-search": {
+    "added": 14,
+    "deleted": 2,
+    "net": 12
   },
   "ui-registry": {
-    "added": 263,
-    "deleted": 22,
-    "net": 241
+    "added": 14,
+    "deleted": 2,
+    "net": 12
+  },
+  "ui-shadcn-smoke": {
+    "added": 14,
+    "deleted": 2,
+    "net": 12
   },
   "um790-backup": {
-    "added": 35,
-    "deleted": 28,
-    "net": 7
+    "added": 14,
+    "deleted": 2,
+    "net": 12
   }
 }
