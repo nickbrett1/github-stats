@@ -15,14 +15,14 @@
     "net": 12
   },
   "circleci-stats": {
-    "added": 56,
-    "deleted": 56,
+    "added": 55,
+    "deleted": 55,
     "net": 0
   },
   "dagu-dags": {
-    "added": 282,
-    "deleted": 7,
-    "net": 275
+    "added": 340,
+    "deleted": 8,
+    "net": 332
   },
   "data-download": {
     "added": 14,
@@ -84,16 +84,16 @@
     "deleted": 41,
     "net": 675
   },
-  "generated_at": "2026-12-04T14:53:32.478796+00:00",
+  "generated_at": "2026-12-05T15:39:53.837015+00:00",
   "genproj": {
     "added": 141,
     "deleted": 151,
     "net": -10
   },
   "github-stats": {
-    "added": 345,
-    "deleted": 335,
-    "net": 10
+    "added": 511,
+    "deleted": 381,
+    "net": 130
   },
   "nas-reach-mcp": {
     "added": 14,
@@ -146,8 +146,8 @@
     "net": 12
   },
   "um790-backup": {
-    "added": 14,
-    "deleted": 2,
-    "net": 12
+    "added": 132,
+    "deleted": 26,
+    "net": 106
   }
 }

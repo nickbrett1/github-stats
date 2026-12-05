@@ -1,21 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-27",
-      "repos": {
-        "circleci-stats": {
-          "added": 8,
-          "deleted": 8,
-          "net": 0
-        },
-        "github-stats": {
-          "added": 87,
-          "deleted": 57,
-          "net": 30
-        }
-      }
-    },
-    {
       "date": "2026-11-28",
       "repos": {
         "circleci-stats": {
@@ -284,10 +269,35 @@
           "net": 12
         }
       }
+    },
+    {
+      "date": "2026-12-04",
+      "repos": {
+        "circleci-stats": {
+          "added": 7,
+          "deleted": 7,
+          "net": 0
+        },
+        "dagu-dags": {
+          "added": 58,
+          "deleted": 1,
+          "net": 57
+        },
+        "github-stats": {
+          "added": 253,
+          "deleted": 103,
+          "net": 150
+        },
+        "um790-backup": {
+          "added": 118,
+          "deleted": 24,
+          "net": 94
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-04T14:53:32.478796+00:00",
+  "generated_at": "2026-12-05T15:39:53.837015+00:00",
   "window_days": 7,
-  "window_end": "2026-12-03",
-  "window_start": "2026-11-27"
+  "window_end": "2026-12-04",
+  "window_start": "2026-11-28"
 }
