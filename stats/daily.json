@@ -1,21 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-11-28",
-      "repos": {
-        "circleci-stats": {
-          "added": 8,
-          "deleted": 8,
-          "net": 0
-        },
-        "github-stats": {
-          "added": 25,
-          "deleted": 30,
-          "net": -5
-        }
-      }
-    },
-    {
       "date": "2026-11-29",
       "repos": {
         "backup-dash": {
@@ -294,10 +279,190 @@
           "net": 94
         }
       }
+    },
+    {
+      "date": "2026-12-05",
+      "repos": {
+        "a2a-goose": {
+          "added": 20,
+          "deleted": 6,
+          "net": 14
+        },
+        "backup-dash": {
+          "added": 30,
+          "deleted": 10,
+          "net": 20
+        },
+        "bd": {
+          "added": 28,
+          "deleted": 6,
+          "net": 22
+        },
+        "circleci-mcp": {
+          "added": 20,
+          "deleted": 6,
+          "net": 14
+        },
+        "circleci-stats": {
+          "added": 8,
+          "deleted": 8,
+          "net": 0
+        },
+        "dagu-dags": {
+          "added": 22,
+          "deleted": 2,
+          "net": 20
+        },
+        "data-download": {
+          "added": 30,
+          "deleted": 10,
+          "net": 20
+        },
+        "data-download-drivers": {
+          "added": 17,
+          "deleted": 9,
+          "net": 8
+        },
+        "data-scout": {
+          "added": 30,
+          "deleted": 10,
+          "net": 20
+        },
+        "data-sourcing-agent": {
+          "added": 28,
+          "deleted": 6,
+          "net": 22
+        },
+        "databento-discovery": {
+          "added": 28,
+          "deleted": 6,
+          "net": 22
+        },
+        "deepseek-balance": {
+          "added": 86,
+          "deleted": 31,
+          "net": 55
+        },
+        "devdash": {
+          "added": 903,
+          "deleted": 375,
+          "net": 528
+        },
+        "devopen": {
+          "added": 280,
+          "deleted": 16,
+          "net": 264
+        },
+        "ftn": {
+          "added": 20,
+          "deleted": 6,
+          "net": 14
+        },
+        "gaggle": {
+          "added": 20,
+          "deleted": 6,
+          "net": 14
+        },
+        "galactic-unicorn": {
+          "added": 28,
+          "deleted": 6,
+          "net": 22
+        },
+        "galactic-unicorn-remote": {
+          "added": 28,
+          "deleted": 6,
+          "net": 22
+        },
+        "gallery": {
+          "added": 28,
+          "deleted": 6,
+          "net": 22
+        },
+        "game-catalog": {
+          "added": 20,
+          "deleted": 6,
+          "net": 14
+        },
+        "genproj": {
+          "added": 49,
+          "deleted": 19,
+          "net": 30
+        },
+        "github-stats": {
+          "added": 40,
+          "deleted": 30,
+          "net": 10
+        },
+        "nas-port-mcp": {
+          "added": 20,
+          "deleted": 6,
+          "net": 14
+        },
+        "nas-reach-mcp": {
+          "added": 28,
+          "deleted": 6,
+          "net": 22
+        },
+        "netwatch-dash": {
+          "added": 28,
+          "deleted": 6,
+          "net": 22
+        },
+        "notes-mcp": {
+          "added": 28,
+          "deleted": 6,
+          "net": 22
+        },
+        "parquet-peek": {
+          "added": 20,
+          "deleted": 6,
+          "net": 14
+        },
+        "pshelf": {
+          "added": 20,
+          "deleted": 6,
+          "net": 14
+        },
+        "reader": {
+          "added": 28,
+          "deleted": 6,
+          "net": 22
+        },
+        "roost": {
+          "added": 28,
+          "deleted": 6,
+          "net": 22
+        },
+        "stratechery-archive": {
+          "added": 30,
+          "deleted": 10,
+          "net": 20
+        },
+        "stratechery-search": {
+          "added": 30,
+          "deleted": 10,
+          "net": 20
+        },
+        "stripe-toddler": {
+          "added": 7,
+          "deleted": 5,
+          "net": 2
+        },
+        "ui-registry": {
+          "added": 30,
+          "deleted": 10,
+          "net": 20
+        },
+        "um790-backup": {
+          "added": 30,
+          "deleted": 10,
+          "net": 20
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-05T15:39:53.837015+00:00",
+  "generated_at": "2026-12-06T15:42:17.597162+00:00",
   "window_days": 7,
-  "window_end": "2026-12-04",
-  "window_start": "2026-11-28"
+  "window_end": "2026-12-05",
+  "window_start": "2026-11-29"
 }
