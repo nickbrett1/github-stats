@@ -5,9 +5,9 @@
     "net": 37
   },
   "backup-dash": {
-    "added": 910,
-    "deleted": 165,
-    "net": 745
+    "added": 80,
+    "deleted": 24,
+    "net": 56
   },
   "bd": {
     "added": 66,
@@ -20,8 +20,8 @@
     "net": 24
   },
   "circleci-stats": {
-    "added": 54,
-    "deleted": 54,
+    "added": 55,
+    "deleted": 55,
     "net": 0
   },
   "dagu-dags": {
@@ -104,16 +104,16 @@
     "deleted": 55,
     "net": 689
   },
-  "generated_at": "2026-12-07T19:39:05.315980+00:00",
+  "generated_at": "2026-12-08T18:31:27.559341+00:00",
   "genproj": {
     "added": 739,
     "deleted": 340,
     "net": 399
   },
   "github-stats": {
-    "added": 798,
-    "deleted": 448,
-    "net": 350
+    "added": 1042,
+    "deleted": 522,
+    "net": 520
   },
   "miniflux-feed-dedup": {
     "added": 37,
