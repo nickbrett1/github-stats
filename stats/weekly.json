@@ -20,14 +20,14 @@
     "net": 24
   },
   "circleci-stats": {
-    "added": 55,
-    "deleted": 55,
+    "added": 51,
+    "deleted": 51,
     "net": 0
   },
   "dagu-dags": {
-    "added": 366,
-    "deleted": 14,
-    "net": 352
+    "added": 85,
+    "deleted": 8,
+    "net": 77
   },
   "data-download": {
     "added": 99,
@@ -53,11 +53,6 @@
     "added": 87,
     "deleted": 29,
     "net": 58
-  },
-  "dbt-duckdb": {
-    "added": 1,
-    "deleted": 1,
-    "net": 0
   },
   "deepseek-balance": {
     "added": 98,
@@ -104,16 +99,16 @@
     "deleted": 55,
     "net": 689
   },
-  "generated_at": "2026-12-08T18:31:27.559341+00:00",
+  "generated_at": "2026-12-09T21:04:50.180565+00:00",
   "genproj": {
     "added": 739,
     "deleted": 340,
     "net": 399
   },
   "github-stats": {
-    "added": 1042,
-    "deleted": 522,
-    "net": 520
+    "added": 1069,
+    "deleted": 554,
+    "net": 515
   },
   "miniflux-feed-dedup": {
     "added": 37,

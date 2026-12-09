@@ -1,26 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-01",
-      "repos": {
-        "circleci-stats": {
-          "added": 11,
-          "deleted": 11,
-          "net": 0
-        },
-        "dagu-dags": {
-          "added": 281,
-          "deleted": 6,
-          "net": 275
-        },
-        "dbt-duckdb": {
-          "added": 1,
-          "deleted": 1,
-          "net": 0
-        }
-      }
-    },
-    {
       "date": "2026-12-02",
       "repos": {
         "a2a-goose": {
@@ -614,10 +594,25 @@
           "net": 175
         }
       }
+    },
+    {
+      "date": "2026-12-08",
+      "repos": {
+        "circleci-stats": {
+          "added": 7,
+          "deleted": 7,
+          "net": 0
+        },
+        "github-stats": {
+          "added": 27,
+          "deleted": 32,
+          "net": -5
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-08T18:31:27.559341+00:00",
+  "generated_at": "2026-12-09T21:04:50.180565+00:00",
   "window_days": 7,
-  "window_end": "2026-12-07",
-  "window_start": "2026-12-01"
+  "window_end": "2026-12-08",
+  "window_start": "2026-12-02"
 }
