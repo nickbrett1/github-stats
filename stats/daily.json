@@ -1,41 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-02",
-      "repos": {
-        "a2a-goose": {
-          "added": 2,
-          "deleted": 2,
-          "net": 0
-        },
-        "circleci-stats": {
-          "added": 7,
-          "deleted": 7,
-          "net": 0
-        },
-        "devopen": {
-          "added": 3277,
-          "deleted": 4,
-          "net": 3273
-        },
-        "game-catalog": {
-          "added": 481,
-          "deleted": 16,
-          "net": 465
-        },
-        "github-stats": {
-          "added": 63,
-          "deleted": 88,
-          "net": -25
-        },
-        "pshelf": {
-          "added": 102,
-          "deleted": 102,
-          "net": 0
-        }
-      }
-    },
-    {
       "date": "2026-12-03",
       "repos": {
         "a2a-goose": {
@@ -609,10 +574,30 @@
           "net": -5
         }
       }
+    },
+    {
+      "date": "2026-12-09",
+      "repos": {
+        "circleci-stats": {
+          "added": 5,
+          "deleted": 5,
+          "net": 0
+        },
+        "github-stats": {
+          "added": 27,
+          "deleted": 37,
+          "net": -10
+        },
+        "netwatch-dash": {
+          "added": 516,
+          "deleted": 8,
+          "net": 508
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-09T21:04:50.180565+00:00",
+  "generated_at": "2026-12-10T22:49:27.091313+00:00",
   "window_days": 7,
-  "window_end": "2026-12-08",
-  "window_start": "2026-12-02"
+  "window_end": "2026-12-09",
+  "window_start": "2026-12-03"
 }

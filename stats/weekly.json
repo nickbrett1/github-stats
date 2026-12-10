@@ -1,7 +1,7 @@
 {
   "a2a-goose": {
-    "added": 74,
-    "deleted": 37,
+    "added": 72,
+    "deleted": 35,
     "net": 37
   },
   "backup-dash": {
@@ -20,8 +20,8 @@
     "net": 24
   },
   "circleci-stats": {
-    "added": 51,
-    "deleted": 51,
+    "added": 49,
+    "deleted": 49,
     "net": 0
   },
   "dagu-dags": {
@@ -65,9 +65,9 @@
     "net": 1173
   },
   "devopen": {
-    "added": 3557,
-    "deleted": 20,
-    "net": 3537
+    "added": 280,
+    "deleted": 16,
+    "net": 264
   },
   "ftn": {
     "added": 1550,
@@ -95,20 +95,20 @@
     "net": 58
   },
   "game-catalog": {
-    "added": 744,
-    "deleted": 55,
-    "net": 689
+    "added": 263,
+    "deleted": 39,
+    "net": 224
   },
-  "generated_at": "2026-12-09T21:04:50.180565+00:00",
+  "generated_at": "2026-12-10T22:49:27.091313+00:00",
   "genproj": {
     "added": 739,
     "deleted": 340,
     "net": 399
   },
   "github-stats": {
-    "added": 1069,
-    "deleted": 554,
-    "net": 515
+    "added": 1033,
+    "deleted": 503,
+    "net": 530
   },
   "miniflux-feed-dedup": {
     "added": 37,
@@ -126,9 +126,9 @@
     "net": 58
   },
   "netwatch-dash": {
-    "added": 114,
-    "deleted": 37,
-    "net": 77
+    "added": 630,
+    "deleted": 45,
+    "net": 585
   },
   "notes-mcp": {
     "added": 77,
@@ -141,8 +141,8 @@
     "net": 38
   },
   "pshelf": {
-    "added": 143,
-    "deleted": 117,
+    "added": 41,
+    "deleted": 15,
     "net": 26
   },
   "reader": {
