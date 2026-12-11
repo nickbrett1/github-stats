@@ -1,18 +1,18 @@
 {
   "a2a-goose": {
-    "added": 72,
-    "deleted": 35,
-    "net": 37
+    "added": 190,
+    "deleted": 61,
+    "net": 129
   },
   "backup-dash": {
-    "added": 80,
-    "deleted": 24,
-    "net": 56
+    "added": 66,
+    "deleted": 22,
+    "net": 44
   },
   "bd": {
-    "added": 66,
-    "deleted": 8,
-    "net": 58
+    "added": 52,
+    "deleted": 6,
+    "net": 46
   },
   "circleci-mcp": {
     "added": 38,
@@ -25,34 +25,34 @@
     "net": 0
   },
   "dagu-dags": {
-    "added": 85,
-    "deleted": 8,
+    "added": 84,
+    "deleted": 7,
     "net": 77
   },
   "data-download": {
-    "added": 99,
-    "deleted": 31,
-    "net": 68
+    "added": 85,
+    "deleted": 29,
+    "net": 56
   },
   "data-download-drivers": {
-    "added": 67,
-    "deleted": 23,
-    "net": 44
+    "added": 53,
+    "deleted": 21,
+    "net": 32
   },
   "data-scout": {
-    "added": 116,
-    "deleted": 32,
-    "net": 84
+    "added": 102,
+    "deleted": 30,
+    "net": 72
   },
   "data-sourcing-agent": {
-    "added": 82,
-    "deleted": 24,
-    "net": 58
+    "added": 68,
+    "deleted": 22,
+    "net": 46
   },
   "databento-discovery": {
-    "added": 87,
-    "deleted": 29,
-    "net": 58
+    "added": 73,
+    "deleted": 27,
+    "net": 46
   },
   "deepseek-balance": {
     "added": 98,
@@ -60,9 +60,9 @@
     "net": 55
   },
   "devdash": {
-    "added": 1697,
-    "deleted": 524,
-    "net": 1173
+    "added": 1683,
+    "deleted": 522,
+    "net": 1161
   },
   "devopen": {
     "added": 280,
@@ -80,35 +80,35 @@
     "net": 14
   },
   "galactic-unicorn": {
-    "added": 103,
-    "deleted": 32,
-    "net": 71
+    "added": 90,
+    "deleted": 31,
+    "net": 59
   },
   "galactic-unicorn-remote": {
-    "added": 88,
-    "deleted": 30,
-    "net": 58
+    "added": 75,
+    "deleted": 29,
+    "net": 46
   },
   "gallery": {
-    "added": 83,
-    "deleted": 25,
-    "net": 58
+    "added": 69,
+    "deleted": 23,
+    "net": 46
   },
   "game-catalog": {
-    "added": 263,
-    "deleted": 39,
-    "net": 224
+    "added": 28,
+    "deleted": 14,
+    "net": 14
   },
-  "generated_at": "2026-12-10T22:49:27.091313+00:00",
+  "generated_at": "2026-12-11T23:34:16.669631+00:00",
   "genproj": {
-    "added": 739,
-    "deleted": 340,
-    "net": 399
+    "added": 725,
+    "deleted": 338,
+    "net": 387
   },
   "github-stats": {
-    "added": 1033,
-    "deleted": 503,
-    "net": 530
+    "added": 997,
+    "deleted": 492,
+    "net": 505
   },
   "miniflux-feed-dedup": {
     "added": 37,
@@ -121,19 +121,19 @@
     "net": 14
   },
   "nas-reach-mcp": {
-    "added": 82,
-    "deleted": 24,
-    "net": 58
+    "added": 68,
+    "deleted": 22,
+    "net": 46
   },
   "netwatch-dash": {
-    "added": 630,
-    "deleted": 45,
-    "net": 585
+    "added": 737,
+    "deleted": 76,
+    "net": 661
   },
   "notes-mcp": {
-    "added": 77,
-    "deleted": 18,
-    "net": 59
+    "added": 63,
+    "deleted": 16,
+    "net": 47
   },
   "parquet-peek": {
     "added": 65,
@@ -141,14 +141,14 @@
     "net": 38
   },
   "pshelf": {
-    "added": 41,
-    "deleted": 15,
-    "net": 26
+    "added": 28,
+    "deleted": 14,
+    "net": 14
   },
   "reader": {
-    "added": 95,
-    "deleted": 24,
-    "net": 71
+    "added": 81,
+    "deleted": 22,
+    "net": 59
   },
   "replay-feed": {
     "added": 7025,
@@ -156,39 +156,39 @@
     "net": 6335
   },
   "roost": {
-    "added": 84,
-    "deleted": 26,
-    "net": 58
+    "added": 71,
+    "deleted": 25,
+    "net": 46
   },
   "stratechery-archive": {
-    "added": 80,
-    "deleted": 24,
-    "net": 56
+    "added": 66,
+    "deleted": 22,
+    "net": 44
   },
   "stratechery-search": {
-    "added": 92,
-    "deleted": 36,
-    "net": 56
+    "added": 78,
+    "deleted": 34,
+    "net": 44
   },
   "stripe-toddler": {
-    "added": 19,
-    "deleted": 17,
+    "added": 22,
+    "deleted": 20,
     "net": 2
   },
   "ui-registry": {
-    "added": 86,
-    "deleted": 30,
-    "net": 56
+    "added": 72,
+    "deleted": 28,
+    "net": 44
   },
   "ui-shadcn-smoke": {
-    "added": 38,
-    "deleted": 2,
-    "net": 36
+    "added": 24,
+    "deleted": 0,
+    "net": 24
   },
   "um790-backup": {
-    "added": 203,
-    "deleted": 53,
-    "net": 150
+    "added": 189,
+    "deleted": 51,
+    "net": 138
   },
   "vikunja-mcp": {
     "added": 37,

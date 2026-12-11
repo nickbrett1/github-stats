@@ -1,151 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-03",
-      "repos": {
-        "a2a-goose": {
-          "added": 13,
-          "deleted": 1,
-          "net": 12
-        },
-        "backup-dash": {
-          "added": 14,
-          "deleted": 2,
-          "net": 12
-        },
-        "bd": {
-          "added": 14,
-          "deleted": 2,
-          "net": 12
-        },
-        "circleci-stats": {
-          "added": 6,
-          "deleted": 6,
-          "net": 0
-        },
-        "dagu-dags": {
-          "added": 1,
-          "deleted": 1,
-          "net": 0
-        },
-        "data-download": {
-          "added": 14,
-          "deleted": 2,
-          "net": 12
-        },
-        "data-download-drivers": {
-          "added": 14,
-          "deleted": 2,
-          "net": 12
-        },
-        "data-scout": {
-          "added": 14,
-          "deleted": 2,
-          "net": 12
-        },
-        "data-sourcing-agent": {
-          "added": 14,
-          "deleted": 2,
-          "net": 12
-        },
-        "databento-discovery": {
-          "added": 14,
-          "deleted": 2,
-          "net": 12
-        },
-        "devdash": {
-          "added": 14,
-          "deleted": 2,
-          "net": 12
-        },
-        "galactic-unicorn": {
-          "added": 13,
-          "deleted": 1,
-          "net": 12
-        },
-        "galactic-unicorn-remote": {
-          "added": 13,
-          "deleted": 1,
-          "net": 12
-        },
-        "gallery": {
-          "added": 14,
-          "deleted": 2,
-          "net": 12
-        },
-        "game-catalog": {
-          "added": 235,
-          "deleted": 25,
-          "net": 210
-        },
-        "genproj": {
-          "added": 14,
-          "deleted": 2,
-          "net": 12
-        },
-        "github-stats": {
-          "added": 78,
-          "deleted": 68,
-          "net": 10
-        },
-        "nas-reach-mcp": {
-          "added": 14,
-          "deleted": 2,
-          "net": 12
-        },
-        "netwatch-dash": {
-          "added": 13,
-          "deleted": 1,
-          "net": 12
-        },
-        "notes-mcp": {
-          "added": 14,
-          "deleted": 2,
-          "net": 12
-        },
-        "pshelf": {
-          "added": 13,
-          "deleted": 1,
-          "net": 12
-        },
-        "reader": {
-          "added": 14,
-          "deleted": 2,
-          "net": 12
-        },
-        "roost": {
-          "added": 13,
-          "deleted": 1,
-          "net": 12
-        },
-        "stratechery-archive": {
-          "added": 14,
-          "deleted": 2,
-          "net": 12
-        },
-        "stratechery-search": {
-          "added": 14,
-          "deleted": 2,
-          "net": 12
-        },
-        "ui-registry": {
-          "added": 14,
-          "deleted": 2,
-          "net": 12
-        },
-        "ui-shadcn-smoke": {
-          "added": 14,
-          "deleted": 2,
-          "net": 12
-        },
-        "um790-backup": {
-          "added": 14,
-          "deleted": 2,
-          "net": 12
-        }
-      }
-    },
-    {
       "date": "2026-12-04",
       "repos": {
         "circleci-stats": {
@@ -174,9 +29,9 @@
       "date": "2026-12-05",
       "repos": {
         "a2a-goose": {
-          "added": 20,
-          "deleted": 6,
-          "net": 14
+          "added": 72,
+          "deleted": 18,
+          "net": 54
         },
         "backup-dash": {
           "added": 30,
@@ -354,9 +209,9 @@
       "date": "2026-12-06",
       "repos": {
         "a2a-goose": {
-          "added": 39,
-          "deleted": 28,
-          "net": 11
+          "added": 51,
+          "deleted": 34,
+          "net": 17
         },
         "backup-dash": {
           "added": 36,
@@ -594,10 +449,40 @@
           "net": 508
         }
       }
+    },
+    {
+      "date": "2026-12-10",
+      "repos": {
+        "a2a-goose": {
+          "added": 67,
+          "deleted": 9,
+          "net": 58
+        },
+        "circleci-stats": {
+          "added": 6,
+          "deleted": 6,
+          "net": 0
+        },
+        "github-stats": {
+          "added": 42,
+          "deleted": 57,
+          "net": -15
+        },
+        "netwatch-dash": {
+          "added": 120,
+          "deleted": 32,
+          "net": 88
+        },
+        "stripe-toddler": {
+          "added": 3,
+          "deleted": 3,
+          "net": 0
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-10T22:49:27.091313+00:00",
+  "generated_at": "2026-12-11T23:34:16.669631+00:00",
   "window_days": 7,
-  "window_end": "2026-12-09",
-  "window_start": "2026-12-03"
+  "window_end": "2026-12-10",
+  "window_start": "2026-12-04"
 }
