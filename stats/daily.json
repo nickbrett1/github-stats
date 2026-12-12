@@ -1,31 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-04",
-      "repos": {
-        "circleci-stats": {
-          "added": 7,
-          "deleted": 7,
-          "net": 0
-        },
-        "dagu-dags": {
-          "added": 58,
-          "deleted": 1,
-          "net": 57
-        },
-        "github-stats": {
-          "added": 253,
-          "deleted": 103,
-          "net": 150
-        },
-        "um790-backup": {
-          "added": 118,
-          "deleted": 24,
-          "net": 94
-        }
-      }
-    },
-    {
       "date": "2026-12-05",
       "repos": {
         "a2a-goose": {
@@ -479,10 +454,40 @@
           "net": 0
         }
       }
+    },
+    {
+      "date": "2026-12-11",
+      "repos": {
+        "a2a-goose": {
+          "added": 1059,
+          "deleted": 35,
+          "net": 1024
+        },
+        "camera-viewer": {
+          "added": 7463,
+          "deleted": 256,
+          "net": 7207
+        },
+        "circleci-stats": {
+          "added": 6,
+          "deleted": 6,
+          "net": 0
+        },
+        "genproj": {
+          "added": 463,
+          "deleted": 30,
+          "net": 433
+        },
+        "github-stats": {
+          "added": 122,
+          "deleted": 237,
+          "net": -115
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-11T23:34:16.669631+00:00",
+  "generated_at": "2026-12-12T22:14:34.080978+00:00",
   "window_days": 7,
-  "window_end": "2026-12-10",
-  "window_start": "2026-12-04"
+  "window_end": "2026-12-11",
+  "window_start": "2026-12-05"
 }

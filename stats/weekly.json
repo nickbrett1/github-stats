@@ -1,8 +1,8 @@
 {
   "a2a-goose": {
-    "added": 190,
-    "deleted": 61,
-    "net": 129
+    "added": 1249,
+    "deleted": 96,
+    "net": 1153
   },
   "backup-dash": {
     "added": 66,
@@ -14,20 +14,25 @@
     "deleted": 6,
     "net": 46
   },
+  "camera-viewer": {
+    "added": 7463,
+    "deleted": 256,
+    "net": 7207
+  },
   "circleci-mcp": {
     "added": 38,
     "deleted": 14,
     "net": 24
   },
   "circleci-stats": {
-    "added": 49,
-    "deleted": 49,
+    "added": 48,
+    "deleted": 48,
     "net": 0
   },
   "dagu-dags": {
-    "added": 84,
-    "deleted": 7,
-    "net": 77
+    "added": 26,
+    "deleted": 6,
+    "net": 20
   },
   "data-download": {
     "added": 85,
@@ -99,16 +104,16 @@
     "deleted": 14,
     "net": 14
   },
-  "generated_at": "2026-12-11T23:34:16.669631+00:00",
+  "generated_at": "2026-12-12T22:14:34.080978+00:00",
   "genproj": {
-    "added": 725,
-    "deleted": 338,
-    "net": 387
+    "added": 1188,
+    "deleted": 368,
+    "net": 820
   },
   "github-stats": {
-    "added": 997,
-    "deleted": 492,
-    "net": 505
+    "added": 866,
+    "deleted": 626,
+    "net": 240
   },
   "miniflux-feed-dedup": {
     "added": 37,
@@ -186,9 +191,9 @@
     "net": 24
   },
   "um790-backup": {
-    "added": 189,
-    "deleted": 51,
-    "net": 138
+    "added": 71,
+    "deleted": 27,
+    "net": 44
   },
   "vikunja-mcp": {
     "added": 37,
