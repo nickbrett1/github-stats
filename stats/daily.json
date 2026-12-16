@@ -1,21 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-08",
-      "repos": {
-        "circleci-stats": {
-          "added": 7,
-          "deleted": 7,
-          "net": 0
-        },
-        "github-stats": {
-          "added": 27,
-          "deleted": 32,
-          "net": -5
-        }
-      }
-    },
-    {
       "date": "2026-12-09",
       "repos": {
         "circleci-stats": {
@@ -174,10 +159,30 @@
           "net": 13
         }
       }
+    },
+    {
+      "date": "2026-12-15",
+      "repos": {
+        "circleci-stats": {
+          "added": 4,
+          "deleted": 4,
+          "net": 0
+        },
+        "github-stats": {
+          "added": 87,
+          "deleted": 387,
+          "net": -300
+        },
+        "stripe-toddler": {
+          "added": 10,
+          "deleted": 10,
+          "net": 0
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-15T01:50:10.223228+00:00",
+  "generated_at": "2026-12-16T02:21:46.837771+00:00",
   "window_days": 7,
-  "window_end": "2026-12-14",
-  "window_start": "2026-12-08"
+  "window_end": "2026-12-15",
+  "window_start": "2026-12-09"
 }
