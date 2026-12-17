@@ -1,26 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-09",
-      "repos": {
-        "circleci-stats": {
-          "added": 5,
-          "deleted": 5,
-          "net": 0
-        },
-        "github-stats": {
-          "added": 27,
-          "deleted": 37,
-          "net": -10
-        },
-        "netwatch-dash": {
-          "added": 516,
-          "deleted": 8,
-          "net": 508
-        }
-      }
-    },
-    {
       "date": "2026-12-10",
       "repos": {
         "a2a-goose": {
@@ -179,10 +159,45 @@
           "net": 0
         }
       }
+    },
+    {
+      "date": "2026-12-16",
+      "repos": {
+        "a2a-goose": {
+          "added": 12,
+          "deleted": 12,
+          "net": 0
+        },
+        "circleci-stats": {
+          "added": 5,
+          "deleted": 5,
+          "net": 0
+        },
+        "devdash": {
+          "added": 219,
+          "deleted": 4,
+          "net": 215
+        },
+        "ftn": {
+          "added": 146,
+          "deleted": 91,
+          "net": 55
+        },
+        "github-stats": {
+          "added": 33,
+          "deleted": 28,
+          "net": 5
+        },
+        "replay-feed": {
+          "added": 3179,
+          "deleted": 111,
+          "net": 3068
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-16T17:16:16.395045+00:00",
+  "generated_at": "2026-12-17T13:09:38.025276+00:00",
   "window_days": 7,
-  "window_end": "2026-12-15",
-  "window_start": "2026-12-09"
+  "window_end": "2026-12-16",
+  "window_start": "2026-12-10"
 }

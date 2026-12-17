@@ -1,7 +1,7 @@
 {
   "a2a-goose": {
-    "added": 1126,
-    "deleted": 44,
+    "added": 1138,
+    "deleted": 56,
     "net": 1082
   },
   "brio-camera": {
@@ -29,21 +29,36 @@
     "deleted": 1,
     "net": 0
   },
-  "generated_at": "2026-12-16T17:16:16.395045+00:00",
+  "devdash": {
+    "added": 219,
+    "deleted": 4,
+    "net": 215
+  },
+  "ftn": {
+    "added": 146,
+    "deleted": 91,
+    "net": 55
+  },
+  "generated_at": "2026-12-17T13:09:38.025276+00:00",
   "genproj": {
     "added": 552,
     "deleted": 103,
     "net": 449
   },
   "github-stats": {
-    "added": 471,
-    "deleted": 1056,
-    "net": -585
+    "added": 477,
+    "deleted": 1047,
+    "net": -570
   },
   "netwatch-dash": {
-    "added": 636,
-    "deleted": 40,
-    "net": 596
+    "added": 120,
+    "deleted": 32,
+    "net": 88
+  },
+  "replay-feed": {
+    "added": 3179,
+    "deleted": 111,
+    "net": 3068
   },
   "roost": {
     "added": 8,
