@@ -1,8 +1,8 @@
 {
   "a2a-goose": {
-    "added": 1138,
-    "deleted": 56,
-    "net": 1082
+    "added": 1071,
+    "deleted": 47,
+    "net": 1024
   },
   "brio-camera": {
     "added": 8082,
@@ -15,13 +15,13 @@
     "net": 10954
   },
   "circleci-stats": {
-    "added": 36,
-    "deleted": 36,
+    "added": 38,
+    "deleted": 38,
     "net": 0
   },
   "dagu-dags": {
-    "added": 13,
-    "deleted": 0,
+    "added": 14,
+    "deleted": 1,
     "net": 13
   },
   "data-sourcing-agent": {
@@ -29,36 +29,36 @@
     "deleted": 1,
     "net": 0
   },
+  "deepseek-balance": {
+    "added": 1505,
+    "deleted": 128,
+    "net": 1377
+  },
   "devdash": {
-    "added": 219,
-    "deleted": 4,
-    "net": 215
+    "added": 617,
+    "deleted": 54,
+    "net": 563
   },
   "ftn": {
     "added": 146,
     "deleted": 91,
     "net": 55
   },
-  "generated_at": "2026-12-17T13:09:38.025276+00:00",
+  "generated_at": "2026-12-18T12:49:47.355874+00:00",
   "genproj": {
     "added": 552,
     "deleted": 103,
     "net": 449
   },
   "github-stats": {
-    "added": 477,
-    "deleted": 1047,
-    "net": -570
-  },
-  "netwatch-dash": {
-    "added": 120,
-    "deleted": 32,
-    "net": 88
+    "added": 497,
+    "deleted": 1022,
+    "net": -525
   },
   "replay-feed": {
-    "added": 3179,
-    "deleted": 111,
-    "net": 3068
+    "added": 5518,
+    "deleted": 155,
+    "net": 5363
   },
   "roost": {
     "added": 8,
@@ -66,8 +66,13 @@
     "net": 0
   },
   "stripe-toddler": {
-    "added": 13,
-    "deleted": 13,
+    "added": 10,
+    "deleted": 10,
     "net": 0
+  },
+  "um790-backup": {
+    "added": 57,
+    "deleted": 9,
+    "net": 48
   }
 }

@@ -1,36 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-10",
-      "repos": {
-        "a2a-goose": {
-          "added": 67,
-          "deleted": 9,
-          "net": 58
-        },
-        "circleci-stats": {
-          "added": 6,
-          "deleted": 6,
-          "net": 0
-        },
-        "github-stats": {
-          "added": 42,
-          "deleted": 57,
-          "net": -15
-        },
-        "netwatch-dash": {
-          "added": 120,
-          "deleted": 32,
-          "net": 88
-        },
-        "stripe-toddler": {
-          "added": 3,
-          "deleted": 3,
-          "net": 0
-        }
-      }
-    },
-    {
       "date": "2026-12-11",
       "repos": {
         "a2a-goose": {
@@ -194,10 +164,50 @@
           "net": 3068
         }
       }
+    },
+    {
+      "date": "2026-12-17",
+      "repos": {
+        "circleci-stats": {
+          "added": 8,
+          "deleted": 8,
+          "net": 0
+        },
+        "dagu-dags": {
+          "added": 1,
+          "deleted": 1,
+          "net": 0
+        },
+        "deepseek-balance": {
+          "added": 1505,
+          "deleted": 128,
+          "net": 1377
+        },
+        "devdash": {
+          "added": 398,
+          "deleted": 50,
+          "net": 348
+        },
+        "github-stats": {
+          "added": 62,
+          "deleted": 32,
+          "net": 30
+        },
+        "replay-feed": {
+          "added": 2339,
+          "deleted": 44,
+          "net": 2295
+        },
+        "um790-backup": {
+          "added": 57,
+          "deleted": 9,
+          "net": 48
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-17T13:09:38.025276+00:00",
+  "generated_at": "2026-12-18T12:49:47.355874+00:00",
   "window_days": 7,
-  "window_end": "2026-12-16",
-  "window_start": "2026-12-10"
+  "window_end": "2026-12-17",
+  "window_start": "2026-12-11"
 }
