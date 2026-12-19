@@ -1,8 +1,8 @@
 {
   "a2a-goose": {
-    "added": 1071,
-    "deleted": 47,
-    "net": 1024
+    "added": 12,
+    "deleted": 12,
+    "net": 0
   },
   "brio-camera": {
     "added": 8082,
@@ -10,19 +10,19 @@
     "net": 7874
   },
   "camera-viewer": {
-    "added": 11705,
-    "deleted": 751,
-    "net": 10954
+    "added": 4242,
+    "deleted": 495,
+    "net": 3747
   },
   "circleci-stats": {
-    "added": 38,
-    "deleted": 38,
+    "added": 40,
+    "deleted": 40,
     "net": 0
   },
   "dagu-dags": {
-    "added": 14,
-    "deleted": 1,
-    "net": 13
+    "added": 25,
+    "deleted": 4,
+    "net": 21
   },
   "data-sourcing-agent": {
     "added": 1,
@@ -34,6 +34,11 @@
     "deleted": 128,
     "net": 1377
   },
+  "desk-camera-mcp": {
+    "added": 10103,
+    "deleted": 502,
+    "net": 9601
+  },
   "devdash": {
     "added": 617,
     "deleted": 54,
@@ -44,20 +49,20 @@
     "deleted": 91,
     "net": 55
   },
-  "generated_at": "2026-12-18T12:49:47.355874+00:00",
+  "generated_at": "2026-12-19T12:13:45.912482+00:00",
   "genproj": {
-    "added": 552,
-    "deleted": 103,
-    "net": 449
+    "added": 89,
+    "deleted": 73,
+    "net": 16
   },
   "github-stats": {
-    "added": 497,
-    "deleted": 1022,
-    "net": -525
+    "added": 447,
+    "deleted": 842,
+    "net": -395
   },
   "replay-feed": {
-    "added": 5518,
-    "deleted": 155,
+    "added": 5563,
+    "deleted": 200,
     "net": 5363
   },
   "roost": {
@@ -69,6 +74,11 @@
     "added": 10,
     "deleted": 10,
     "net": 0
+  },
+  "traffic-capture": {
+    "added": 5282,
+    "deleted": 143,
+    "net": 5139
   },
   "um790-backup": {
     "added": 57,
