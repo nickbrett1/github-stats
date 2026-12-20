@@ -1,31 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-12",
-      "repos": {
-        "brio-camera": {
-          "added": 7048,
-          "deleted": 178,
-          "net": 6870
-        },
-        "camera-viewer": {
-          "added": 1845,
-          "deleted": 87,
-          "net": 1758
-        },
-        "circleci-stats": {
-          "added": 5,
-          "deleted": 5,
-          "net": 0
-        },
-        "github-stats": {
-          "added": 56,
-          "deleted": 46,
-          "net": 10
-        }
-      }
-    },
-    {
       "date": "2026-12-13",
       "repos": {
         "brio-camera": {
@@ -209,10 +184,45 @@
           "net": 5139
         }
       }
+    },
+    {
+      "date": "2026-12-19",
+      "repos": {
+        "circleci-stats": {
+          "added": 8,
+          "deleted": 8,
+          "net": 0
+        },
+        "dagu-dags": {
+          "added": 103,
+          "deleted": 103,
+          "net": 0
+        },
+        "desk-camera-mcp": {
+          "added": 632,
+          "deleted": 56,
+          "net": 576
+        },
+        "ftn": {
+          "added": 6218,
+          "deleted": 654,
+          "net": 5564
+        },
+        "github-stats": {
+          "added": 68,
+          "deleted": 53,
+          "net": 15
+        },
+        "traffic-capture": {
+          "added": 3978,
+          "deleted": 510,
+          "net": 3468
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-19T12:13:45.912482+00:00",
+  "generated_at": "2026-12-20T12:21:40.142840+00:00",
   "window_days": 7,
-  "window_end": "2026-12-18",
-  "window_start": "2026-12-12"
+  "window_end": "2026-12-19",
+  "window_start": "2026-12-13"
 }
