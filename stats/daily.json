@@ -1,46 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-13",
-      "repos": {
-        "brio-camera": {
-          "added": 1034,
-          "deleted": 30,
-          "net": 1004
-        },
-        "camera-viewer": {
-          "added": 2397,
-          "deleted": 408,
-          "net": 1989
-        },
-        "circleci-stats": {
-          "added": 5,
-          "deleted": 5,
-          "net": 0
-        },
-        "data-sourcing-agent": {
-          "added": 1,
-          "deleted": 1,
-          "net": 0
-        },
-        "genproj": {
-          "added": 89,
-          "deleted": 73,
-          "net": 16
-        },
-        "github-stats": {
-          "added": 137,
-          "deleted": 292,
-          "net": -155
-        },
-        "roost": {
-          "added": 8,
-          "deleted": 8,
-          "net": 0
-        }
-      }
-    },
-    {
       "date": "2026-12-14",
       "repos": {
         "circleci-stats": {
@@ -219,10 +179,55 @@
           "net": 3468
         }
       }
+    },
+    {
+      "date": "2026-12-20",
+      "repos": {
+        "circleci-stats": {
+          "added": 8,
+          "deleted": 8,
+          "net": 0
+        },
+        "ftn": {
+          "added": 42,
+          "deleted": 114,
+          "net": -72
+        },
+        "genproj": {
+          "added": 57,
+          "deleted": 79,
+          "net": -22
+        },
+        "github-stats": {
+          "added": 61,
+          "deleted": 51,
+          "net": 10
+        },
+        "notes-mcp": {
+          "added": 2,
+          "deleted": 2,
+          "net": 0
+        },
+        "replay-feed": {
+          "added": 51,
+          "deleted": 26,
+          "net": 25
+        },
+        "roost": {
+          "added": 2,
+          "deleted": 2,
+          "net": 0
+        },
+        "traffic-capture": {
+          "added": 55,
+          "deleted": 2,
+          "net": 53
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-20T12:21:40.142840+00:00",
+  "generated_at": "2026-12-21T15:27:49.116893+00:00",
   "window_days": 7,
-  "window_end": "2026-12-19",
-  "window_start": "2026-12-13"
+  "window_end": "2026-12-20",
+  "window_start": "2026-12-14"
 }
