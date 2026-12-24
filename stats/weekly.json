@@ -1,12 +1,12 @@
 {
   "a2a-goose": {
-    "added": 12,
-    "deleted": 12,
+    "added": 4,
+    "deleted": 4,
     "net": 0
   },
   "circleci-stats": {
-    "added": 51,
-    "deleted": 51,
+    "added": 55,
+    "deleted": 55,
     "net": 0
   },
   "dagu-dags": {
@@ -25,24 +25,24 @@
     "net": 10177
   },
   "devdash": {
-    "added": 617,
-    "deleted": 54,
-    "net": 563
+    "added": 398,
+    "deleted": 50,
+    "net": 348
   },
   "ftn": {
-    "added": 7111,
-    "deleted": 1534,
-    "net": 5577
+    "added": 7755,
+    "deleted": 1443,
+    "net": 6312
   },
-  "generated_at": "2026-12-23T13:52:01.288091+00:00",
+  "generated_at": "2026-12-24T13:56:09.811395+00:00",
   "genproj": {
     "added": 57,
     "deleted": 79,
     "net": -22
   },
   "github-stats": {
-    "added": 419,
-    "deleted": 334,
+    "added": 433,
+    "deleted": 348,
     "net": 85
   },
   "notes-mcp": {
@@ -51,9 +51,9 @@
     "net": 0
   },
   "replay-feed": {
-    "added": 6486,
-    "deleted": 403,
-    "net": 6083
+    "added": 4373,
+    "deleted": 429,
+    "net": 3944
   },
   "roost": {
     "added": 2,
@@ -61,9 +61,9 @@
     "net": 0
   },
   "traffic-capture": {
-    "added": 9395,
-    "deleted": 658,
-    "net": 8737
+    "added": 9461,
+    "deleted": 667,
+    "net": 8794
   },
   "um790-backup": {
     "added": 57,

@@ -1,41 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-16",
-      "repos": {
-        "a2a-goose": {
-          "added": 12,
-          "deleted": 12,
-          "net": 0
-        },
-        "circleci-stats": {
-          "added": 5,
-          "deleted": 5,
-          "net": 0
-        },
-        "devdash": {
-          "added": 219,
-          "deleted": 4,
-          "net": 215
-        },
-        "ftn": {
-          "added": 146,
-          "deleted": 91,
-          "net": 55
-        },
-        "github-stats": {
-          "added": 33,
-          "deleted": 28,
-          "net": 5
-        },
-        "replay-feed": {
-          "added": 3179,
-          "deleted": 111,
-          "net": 3068
-        }
-      }
-    },
-    {
       "date": "2026-12-17",
       "repos": {
         "circleci-stats": {
@@ -249,10 +214,45 @@
           "net": 52
         }
       }
+    },
+    {
+      "date": "2026-12-23",
+      "repos": {
+        "a2a-goose": {
+          "added": 4,
+          "deleted": 4,
+          "net": 0
+        },
+        "circleci-stats": {
+          "added": 9,
+          "deleted": 9,
+          "net": 0
+        },
+        "ftn": {
+          "added": 790,
+          "deleted": 0,
+          "net": 790
+        },
+        "github-stats": {
+          "added": 47,
+          "deleted": 42,
+          "net": 5
+        },
+        "replay-feed": {
+          "added": 1066,
+          "deleted": 137,
+          "net": 929
+        },
+        "traffic-capture": {
+          "added": 66,
+          "deleted": 9,
+          "net": 57
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-23T13:52:01.288091+00:00",
+  "generated_at": "2026-12-24T13:56:09.811395+00:00",
   "window_days": 7,
-  "window_end": "2026-12-22",
-  "window_start": "2026-12-16"
+  "window_end": "2026-12-23",
+  "window_start": "2026-12-17"
 }
