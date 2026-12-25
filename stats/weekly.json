@@ -1,73 +1,248 @@
 {
   "a2a-goose": {
-    "added": 4,
-    "deleted": 4,
-    "net": 0
+    "added": 33,
+    "deleted": 5,
+    "net": 28
+  },
+  "agent-swarm": {
+    "added": 28,
+    "deleted": 1,
+    "net": 27
+  },
+  "agy-telemetry": {
+    "added": 28,
+    "deleted": 1,
+    "net": 27
+  },
+  "backup-dash": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "bd": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "brio-camera": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "camera-viewer": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "circleci-mcp": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
   },
   "circleci-stats": {
-    "added": 55,
-    "deleted": 55,
+    "added": 54,
+    "deleted": 54,
     "net": 0
+  },
+  "dagster-tutorial": {
+    "added": 28,
+    "deleted": 1,
+    "net": 27
   },
   "dagu-dags": {
-    "added": 254,
-    "deleted": 107,
-    "net": 147
-  },
-  "deepseek-balance": {
-    "added": 2120,
-    "deleted": 165,
-    "net": 1955
-  },
-  "desk-camera-mcp": {
-    "added": 10735,
-    "deleted": 558,
-    "net": 10177
-  },
-  "devdash": {
-    "added": 398,
-    "deleted": 50,
+    "added": 458,
+    "deleted": 110,
     "net": 348
   },
-  "ftn": {
-    "added": 7755,
-    "deleted": 1443,
-    "net": 6312
+  "dagu-mcp": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
   },
-  "generated_at": "2026-12-24T13:56:09.811395+00:00",
+  "data-download": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "data-download-drivers": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "data-scout": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "data-sourcing-agent": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "databento-discovery": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "dbt-duckdb": {
+    "added": 28,
+    "deleted": 1,
+    "net": 27
+  },
+  "deepseek-balance": {
+    "added": 644,
+    "deleted": 38,
+    "net": 606
+  },
+  "desk-camera-mcp": {
+    "added": 10764,
+    "deleted": 559,
+    "net": 10205
+  },
+  "devdash": {
+    "added": 79,
+    "deleted": 7,
+    "net": 72
+  },
+  "devopen": {
+    "added": 261,
+    "deleted": 15,
+    "net": 246
+  },
+  "ftn": {
+    "added": 8197,
+    "deleted": 1774,
+    "net": 6423
+  },
+  "gaggle": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "galactic-unicorn": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "galactic-unicorn-remote": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "gallery": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "game-catalog": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "generated_at": "2026-12-25T13:51:22.668502+00:00",
   "genproj": {
-    "added": 57,
-    "deleted": 79,
-    "net": -22
+    "added": 162,
+    "deleted": 83,
+    "net": 79
   },
   "github-stats": {
-    "added": 433,
-    "deleted": 348,
-    "net": 85
+    "added": 428,
+    "deleted": 373,
+    "net": 55
+  },
+  "huddle-concept": {
+    "added": 28,
+    "deleted": 1,
+    "net": 27
+  },
+  "miniflux-feed-dedup": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "nas-port-mcp": {
+    "added": 28,
+    "deleted": 1,
+    "net": 27
+  },
+  "nas-reach-mcp": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "netwatch-dash": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
   },
   "notes-mcp": {
-    "added": 2,
-    "deleted": 2,
-    "net": 0
+    "added": 31,
+    "deleted": 3,
+    "net": 28
+  },
+  "parquet-peek": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "pshelf": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "reader": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
   },
   "replay-feed": {
-    "added": 4373,
-    "deleted": 429,
-    "net": 3944
+    "added": 2371,
+    "deleted": 471,
+    "net": 1900
   },
   "roost": {
-    "added": 2,
-    "deleted": 2,
-    "net": 0
+    "added": 31,
+    "deleted": 3,
+    "net": 28
+  },
+  "stratechery-archive": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "stratechery-search": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "stripe-toddler": {
+    "added": 28,
+    "deleted": 1,
+    "net": 27
   },
   "traffic-capture": {
-    "added": 9461,
-    "deleted": 667,
-    "net": 8794
+    "added": 9490,
+    "deleted": 668,
+    "net": 8822
+  },
+  "ui-registry": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
+  },
+  "ui-shadcn-smoke": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
   },
   "um790-backup": {
-    "added": 57,
-    "deleted": 9,
-    "net": 48
+    "added": 43,
+    "deleted": 0,
+    "net": 43
+  },
+  "vikunja-mcp": {
+    "added": 29,
+    "deleted": 1,
+    "net": 28
   }
 }
