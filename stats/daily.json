@@ -1,41 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-18",
-      "repos": {
-        "circleci-stats": {
-          "added": 8,
-          "deleted": 8,
-          "net": 0
-        },
-        "dagu-dags": {
-          "added": 11,
-          "deleted": 3,
-          "net": 8
-        },
-        "desk-camera-mcp": {
-          "added": 10103,
-          "deleted": 502,
-          "net": 9601
-        },
-        "github-stats": {
-          "added": 72,
-          "deleted": 57,
-          "net": 15
-        },
-        "replay-feed": {
-          "added": 45,
-          "deleted": 45,
-          "net": 0
-        },
-        "traffic-capture": {
-          "added": 5282,
-          "deleted": 143,
-          "net": 5139
-        }
-      }
-    },
-    {
       "date": "2026-12-19",
       "repos": {
         "circleci-stats": {
@@ -157,6 +122,11 @@
           "added": 139,
           "deleted": 0,
           "net": 139
+        },
+        "dbt-duckdb": {
+          "added": 20,
+          "deleted": 9,
+          "net": 11
         },
         "ftn": {
           "added": 705,
@@ -459,10 +429,75 @@
           "net": 28
         }
       }
+    },
+    {
+      "date": "2026-12-25",
+      "repos": {
+        "agent-swarm": {
+          "added": 18,
+          "deleted": 13,
+          "net": 5
+        },
+        "camera-viewer": {
+          "added": 4162,
+          "deleted": 3562,
+          "net": 600
+        },
+        "circleci-stats": {
+          "added": 7,
+          "deleted": 7,
+          "net": 0
+        },
+        "dagu-mcp": {
+          "added": 12,
+          "deleted": 9,
+          "net": 3
+        },
+        "dbt-duckdb": {
+          "added": 10,
+          "deleted": 4,
+          "net": 6
+        },
+        "ducklake-ui": {
+          "added": 5410,
+          "deleted": 146,
+          "net": 5264
+        },
+        "feast-ui": {
+          "added": 5273,
+          "deleted": 150,
+          "net": 5123
+        },
+        "ftn": {
+          "added": 255,
+          "deleted": 182,
+          "net": 73
+        },
+        "github-stats": {
+          "added": 470,
+          "deleted": 85,
+          "net": 385
+        },
+        "huddle-concept": {
+          "added": 18,
+          "deleted": 13,
+          "net": 5
+        },
+        "miniflux-feed-dedup": {
+          "added": 14,
+          "deleted": 9,
+          "net": 5
+        },
+        "vikunja-mcp": {
+          "added": 7,
+          "deleted": 3,
+          "net": 4
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-25T13:51:22.668502+00:00",
+  "generated_at": "2026-12-26T13:08:41.489643+00:00",
   "window_days": 7,
-  "window_end": "2026-12-24",
-  "window_start": "2026-12-18"
+  "window_end": "2026-12-25",
+  "window_start": "2026-12-19"
 }
