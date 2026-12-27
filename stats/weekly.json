@@ -50,8 +50,8 @@
     "net": 27
   },
   "dagu-dags": {
-    "added": 447,
-    "deleted": 107,
+    "added": 345,
+    "deleted": 5,
     "net": 340
   },
   "dagu-mcp": {
@@ -85,9 +85,9 @@
     "net": 28
   },
   "dbt-duckdb": {
-    "added": 58,
-    "deleted": 14,
-    "net": 44
+    "added": 64,
+    "deleted": 16,
+    "net": 48
   },
   "deepseek-balance": {
     "added": 644,
@@ -95,9 +95,9 @@
     "net": 606
   },
   "desk-camera-mcp": {
-    "added": 661,
-    "deleted": 57,
-    "net": 604
+    "added": 29,
+    "deleted": 1,
+    "net": 28
   },
   "devdash": {
     "added": 79,
@@ -120,9 +120,9 @@
     "net": 5123
   },
   "ftn": {
-    "added": 8452,
-    "deleted": 1956,
-    "net": 6496
+    "added": 2491,
+    "deleted": 2931,
+    "net": -440
   },
   "gaggle": {
     "added": 29,
@@ -149,16 +149,16 @@
     "deleted": 1,
     "net": 28
   },
-  "generated_at": "2026-12-26T13:08:41.489643+00:00",
+  "generated_at": "2026-12-27T13:21:58.888265+00:00",
   "genproj": {
     "added": 162,
     "deleted": 83,
     "net": 79
   },
   "github-stats": {
-    "added": 826,
-    "deleted": 401,
-    "net": 425
+    "added": 882,
+    "deleted": 427,
+    "net": 455
   },
   "huddle-concept": {
     "added": 46,
@@ -231,9 +231,9 @@
     "net": 27
   },
   "traffic-capture": {
-    "added": 4208,
-    "deleted": 525,
-    "net": 3683
+    "added": 230,
+    "deleted": 15,
+    "net": 215
   },
   "ui-registry": {
     "added": 29,
@@ -246,9 +246,9 @@
     "net": 28
   },
   "um790-backup": {
-    "added": 43,
-    "deleted": 0,
-    "net": 43
+    "added": 126,
+    "deleted": 3,
+    "net": 123
   },
   "vikunja-mcp": {
     "added": 36,

@@ -1,41 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-19",
-      "repos": {
-        "circleci-stats": {
-          "added": 8,
-          "deleted": 8,
-          "net": 0
-        },
-        "dagu-dags": {
-          "added": 103,
-          "deleted": 103,
-          "net": 0
-        },
-        "desk-camera-mcp": {
-          "added": 632,
-          "deleted": 56,
-          "net": 576
-        },
-        "ftn": {
-          "added": 6218,
-          "deleted": 654,
-          "net": 5564
-        },
-        "github-stats": {
-          "added": 68,
-          "deleted": 53,
-          "net": 15
-        },
-        "traffic-capture": {
-          "added": 3978,
-          "deleted": 510,
-          "net": 3468
-        }
-      }
-    },
-    {
       "date": "2026-12-20",
       "repos": {
         "circleci-stats": {
@@ -494,10 +459,45 @@
           "net": 4
         }
       }
+    },
+    {
+      "date": "2026-12-26",
+      "repos": {
+        "circleci-stats": {
+          "added": 8,
+          "deleted": 8,
+          "net": 0
+        },
+        "dagu-dags": {
+          "added": 1,
+          "deleted": 1,
+          "net": 0
+        },
+        "dbt-duckdb": {
+          "added": 6,
+          "deleted": 2,
+          "net": 4
+        },
+        "ftn": {
+          "added": 257,
+          "deleted": 1629,
+          "net": -1372
+        },
+        "github-stats": {
+          "added": 124,
+          "deleted": 79,
+          "net": 45
+        },
+        "um790-backup": {
+          "added": 83,
+          "deleted": 3,
+          "net": 80
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-26T13:08:41.489643+00:00",
+  "generated_at": "2026-12-27T13:21:58.888265+00:00",
   "window_days": 7,
-  "window_end": "2026-12-25",
-  "window_start": "2026-12-19"
+  "window_end": "2026-12-26",
+  "window_start": "2026-12-20"
 }
