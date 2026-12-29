@@ -40,8 +40,8 @@
     "net": 28
   },
   "circleci-stats": {
-    "added": 52,
-    "deleted": 52,
+    "added": 51,
+    "deleted": 51,
     "net": 0
   },
   "dagster-tutorial": {
@@ -90,9 +90,9 @@
     "net": 48
   },
   "deepseek-balance": {
-    "added": 692,
-    "deleted": 55,
-    "net": 637
+    "added": 91,
+    "deleted": 24,
+    "net": 67
   },
   "desk-camera-mcp": {
     "added": 304,
@@ -100,14 +100,19 @@
     "net": 232
   },
   "devdash": {
-    "added": 81,
+    "added": 239,
     "deleted": 9,
-    "net": 72
+    "net": 230
   },
   "devopen": {
     "added": 263,
     "deleted": 17,
     "net": 246
+  },
+  "devreap": {
+    "added": 15,
+    "deleted": 0,
+    "net": 15
   },
   "ducklake-ui": {
     "added": 5412,
@@ -120,9 +125,9 @@
     "net": 5123
   },
   "ftn": {
-    "added": 2630,
-    "deleted": 2888,
-    "net": -258
+    "added": 3850,
+    "deleted": 3561,
+    "net": 289
   },
   "gaggle": {
     "added": 30,
@@ -149,16 +154,16 @@
     "deleted": 2,
     "net": 28
   },
-  "generated_at": "2026-12-28T16:43:32.934462+00:00",
+  "generated_at": "2026-12-29T15:03:24.151216+00:00",
   "genproj": {
-    "added": 171,
-    "deleted": 361,
-    "net": -190
+    "added": 208,
+    "deleted": 362,
+    "net": -154
   },
   "github-stats": {
-    "added": 880,
-    "deleted": 435,
-    "net": 445
+    "added": 1152,
+    "deleted": 512,
+    "net": 640
   },
   "huddle-concept": {
     "added": 46,
@@ -206,14 +211,14 @@
     "net": 28
   },
   "replay-feed": {
-    "added": 2277,
-    "deleted": 402,
-    "net": 1875
+    "added": 1747,
+    "deleted": 384,
+    "net": 1363
   },
   "roost": {
-    "added": 45,
-    "deleted": 59,
-    "net": -14
+    "added": 67,
+    "deleted": 83,
+    "net": -16
   },
   "stratechery-archive": {
     "added": 31,
@@ -221,19 +226,19 @@
     "net": 28
   },
   "stratechery-search": {
-    "added": 31,
+    "added": 49,
     "deleted": 3,
-    "net": 28
+    "net": 46
   },
   "stripe-toddler": {
-    "added": 29,
-    "deleted": 2,
-    "net": 27
+    "added": 105,
+    "deleted": 66,
+    "net": 39
   },
   "traffic-capture": {
-    "added": 177,
-    "deleted": 15,
-    "net": 162
+    "added": 97,
+    "deleted": 12,
+    "net": 85
   },
   "ui-registry": {
     "added": 897,

@@ -1,36 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-21",
-      "repos": {
-        "circleci-stats": {
-          "added": 7,
-          "deleted": 7,
-          "net": 0
-        },
-        "deepseek-balance": {
-          "added": 615,
-          "deleted": 37,
-          "net": 578
-        },
-        "github-stats": {
-          "added": 73,
-          "deleted": 78,
-          "net": -5
-        },
-        "replay-feed": {
-          "added": 807,
-          "deleted": 164,
-          "net": 643
-        },
-        "traffic-capture": {
-          "added": 80,
-          "deleted": 3,
-          "net": 77
-        }
-      }
-    },
-    {
       "date": "2026-12-22",
       "repos": {
         "circleci-stats": {
@@ -684,10 +654,70 @@
           "net": 0
         }
       }
+    },
+    {
+      "date": "2026-12-28",
+      "repos": {
+        "circleci-stats": {
+          "added": 6,
+          "deleted": 6,
+          "net": 0
+        },
+        "deepseek-balance": {
+          "added": 14,
+          "deleted": 6,
+          "net": 8
+        },
+        "devdash": {
+          "added": 158,
+          "deleted": 0,
+          "net": 158
+        },
+        "devreap": {
+          "added": 15,
+          "deleted": 0,
+          "net": 15
+        },
+        "ftn": {
+          "added": 1220,
+          "deleted": 673,
+          "net": 547
+        },
+        "genproj": {
+          "added": 37,
+          "deleted": 1,
+          "net": 36
+        },
+        "github-stats": {
+          "added": 345,
+          "deleted": 155,
+          "net": 190
+        },
+        "replay-feed": {
+          "added": 277,
+          "deleted": 146,
+          "net": 131
+        },
+        "roost": {
+          "added": 22,
+          "deleted": 24,
+          "net": -2
+        },
+        "stratechery-search": {
+          "added": 18,
+          "deleted": 0,
+          "net": 18
+        },
+        "stripe-toddler": {
+          "added": 76,
+          "deleted": 64,
+          "net": 12
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-28T16:43:32.934462+00:00",
+  "generated_at": "2026-12-29T15:03:24.151216+00:00",
   "window_days": 7,
-  "window_end": "2026-12-27",
-  "window_start": "2026-12-21"
+  "window_end": "2026-12-28",
+  "window_start": "2026-12-22"
 }
