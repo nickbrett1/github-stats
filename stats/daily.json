@@ -1,41 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-22",
-      "repos": {
-        "circleci-stats": {
-          "added": 7,
-          "deleted": 7,
-          "net": 0
-        },
-        "dagu-dags": {
-          "added": 139,
-          "deleted": 0,
-          "net": 139
-        },
-        "dbt-duckdb": {
-          "added": 20,
-          "deleted": 9,
-          "net": 11
-        },
-        "ftn": {
-          "added": 705,
-          "deleted": 675,
-          "net": 30
-        },
-        "github-stats": {
-          "added": 50,
-          "deleted": 35,
-          "net": 15
-        },
-        "replay-feed": {
-          "added": 65,
-          "deleted": 13,
-          "net": 52
-        }
-      }
-    },
-    {
       "date": "2026-12-23",
       "repos": {
         "a2a-goose": {
@@ -714,10 +679,50 @@
           "net": 12
         }
       }
+    },
+    {
+      "date": "2026-12-29",
+      "repos": {
+        "circleci-stats": {
+          "added": 7,
+          "deleted": 7,
+          "net": 0
+        },
+        "dbt-duckdb": {
+          "added": 1,
+          "deleted": 1,
+          "net": 0
+        },
+        "devreap": {
+          "added": 65,
+          "deleted": 1,
+          "net": 64
+        },
+        "github-stats": {
+          "added": 99,
+          "deleted": 64,
+          "net": 35
+        },
+        "replay-feed": {
+          "added": 393,
+          "deleted": 163,
+          "net": 230
+        },
+        "stripe-toddler": {
+          "added": 14,
+          "deleted": 2,
+          "net": 12
+        },
+        "traffic-capture": {
+          "added": 1826,
+          "deleted": 349,
+          "net": 1477
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-29T15:03:24.151216+00:00",
+  "generated_at": "2026-12-30T14:23:00.912143+00:00",
   "window_days": 7,
-  "window_end": "2026-12-28",
-  "window_start": "2026-12-22"
+  "window_end": "2026-12-29",
+  "window_start": "2026-12-23"
 }

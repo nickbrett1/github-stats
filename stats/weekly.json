@@ -50,9 +50,9 @@
     "net": 27
   },
   "dagu-dags": {
-    "added": 395,
+    "added": 256,
     "deleted": 14,
-    "net": 381
+    "net": 242
   },
   "dagu-mcp": {
     "added": 42,
@@ -85,9 +85,9 @@
     "net": 28
   },
   "dbt-duckdb": {
-    "added": 64,
-    "deleted": 16,
-    "net": 48
+    "added": 45,
+    "deleted": 8,
+    "net": 37
   },
   "deepseek-balance": {
     "added": 91,
@@ -110,9 +110,9 @@
     "net": 246
   },
   "devreap": {
-    "added": 15,
-    "deleted": 0,
-    "net": 15
+    "added": 80,
+    "deleted": 1,
+    "net": 79
   },
   "ducklake-ui": {
     "added": 5412,
@@ -125,9 +125,9 @@
     "net": 5123
   },
   "ftn": {
-    "added": 3850,
-    "deleted": 3561,
-    "net": 289
+    "added": 3145,
+    "deleted": 2886,
+    "net": 259
   },
   "gaggle": {
     "added": 30,
@@ -154,16 +154,16 @@
     "deleted": 2,
     "net": 28
   },
-  "generated_at": "2026-12-29T15:03:24.151216+00:00",
+  "generated_at": "2026-12-30T14:23:00.912143+00:00",
   "genproj": {
     "added": 208,
     "deleted": 362,
     "net": -154
   },
   "github-stats": {
-    "added": 1152,
-    "deleted": 512,
-    "net": 640
+    "added": 1201,
+    "deleted": 541,
+    "net": 660
   },
   "huddle-concept": {
     "added": 46,
@@ -211,9 +211,9 @@
     "net": 28
   },
   "replay-feed": {
-    "added": 1747,
-    "deleted": 384,
-    "net": 1363
+    "added": 2075,
+    "deleted": 534,
+    "net": 1541
   },
   "roost": {
     "added": 67,
@@ -231,14 +231,14 @@
     "net": 46
   },
   "stripe-toddler": {
-    "added": 105,
-    "deleted": 66,
-    "net": 39
+    "added": 119,
+    "deleted": 68,
+    "net": 51
   },
   "traffic-capture": {
-    "added": 97,
-    "deleted": 12,
-    "net": 85
+    "added": 1923,
+    "deleted": 361,
+    "net": 1562
   },
   "ui-registry": {
     "added": 897,
