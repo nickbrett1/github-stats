@@ -1,8 +1,8 @@
 {
   "a2a-goose": {
-    "added": 290,
-    "deleted": 17,
-    "net": 273
+    "added": 308,
+    "deleted": 77,
+    "net": 231
   },
   "agent-swarm": {
     "added": 46,
@@ -40,8 +40,8 @@
     "net": 28
   },
   "circleci-stats": {
-    "added": 51,
-    "deleted": 51,
+    "added": 48,
+    "deleted": 48,
     "net": 0
   },
   "dagster-tutorial": {
@@ -125,9 +125,9 @@
     "net": 5123
   },
   "ftn": {
-    "added": 3145,
+    "added": 2355,
     "deleted": 2886,
-    "net": 259
+    "net": -531
   },
   "gaggle": {
     "added": 30,
@@ -154,15 +154,15 @@
     "deleted": 2,
     "net": 28
   },
-  "generated_at": "2026-12-30T14:23:00.912143+00:00",
+  "generated_at": "2026-12-31T14:35:23.848787+00:00",
   "genproj": {
     "added": 208,
     "deleted": 362,
     "net": -154
   },
   "github-stats": {
-    "added": 1201,
-    "deleted": 541,
+    "added": 1221,
+    "deleted": 561,
     "net": 660
   },
   "huddle-concept": {
@@ -211,9 +211,9 @@
     "net": 28
   },
   "replay-feed": {
-    "added": 2075,
-    "deleted": 534,
-    "net": 1541
+    "added": 1726,
+    "deleted": 740,
+    "net": 986
   },
   "roost": {
     "added": 67,
@@ -236,9 +236,9 @@
     "net": 51
   },
   "traffic-capture": {
-    "added": 1923,
-    "deleted": 361,
-    "net": 1562
+    "added": 1857,
+    "deleted": 352,
+    "net": 1505
   },
   "ui-registry": {
     "added": 897,
