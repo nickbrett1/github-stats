@@ -1,71 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-25",
-      "repos": {
-        "agent-swarm": {
-          "added": 18,
-          "deleted": 13,
-          "net": 5
-        },
-        "camera-viewer": {
-          "added": 4162,
-          "deleted": 3562,
-          "net": 600
-        },
-        "circleci-stats": {
-          "added": 7,
-          "deleted": 7,
-          "net": 0
-        },
-        "dagu-mcp": {
-          "added": 12,
-          "deleted": 9,
-          "net": 3
-        },
-        "dbt-duckdb": {
-          "added": 10,
-          "deleted": 4,
-          "net": 6
-        },
-        "ducklake-ui": {
-          "added": 5410,
-          "deleted": 146,
-          "net": 5264
-        },
-        "feast-ui": {
-          "added": 5273,
-          "deleted": 150,
-          "net": 5123
-        },
-        "ftn": {
-          "added": 255,
-          "deleted": 182,
-          "net": 73
-        },
-        "github-stats": {
-          "added": 470,
-          "deleted": 85,
-          "net": 385
-        },
-        "huddle-concept": {
-          "added": 18,
-          "deleted": 13,
-          "net": 5
-        },
-        "miniflux-feed-dedup": {
-          "added": 14,
-          "deleted": 9,
-          "net": 5
-        },
-        "vikunja-mcp": {
-          "added": 7,
-          "deleted": 3,
-          "net": 4
-        }
-      }
-    },
-    {
       "date": "2026-12-26",
       "repos": {
         "circleci-stats": {
@@ -479,10 +414,50 @@
           "net": -10
         }
       }
+    },
+    {
+      "date": "2027-01-01",
+      "repos": {
+        "circleci-stats": {
+          "added": 10,
+          "deleted": 10,
+          "net": 0
+        },
+        "dagu-dags": {
+          "added": 2,
+          "deleted": 2,
+          "net": 0
+        },
+        "desk-camera-mcp": {
+          "added": 1904,
+          "deleted": 406,
+          "net": 1498
+        },
+        "github-stats": {
+          "added": 161,
+          "deleted": 401,
+          "net": -240
+        },
+        "hostpulse": {
+          "added": 6019,
+          "deleted": 175,
+          "net": 5844
+        },
+        "pixeldash": {
+          "added": 36382,
+          "deleted": 2593,
+          "net": 33789
+        },
+        "um790-backup": {
+          "added": 121,
+          "deleted": 9,
+          "net": 112
+        }
+      }
     }
   ],
-  "generated_at": "2027-01-01T14:59:17.351821+00:00",
+  "generated_at": "2027-01-02T13:46:51.840708+00:00",
   "window_days": 7,
-  "window_end": "2026-12-31",
-  "window_start": "2026-12-25"
+  "window_end": "2027-01-01",
+  "window_start": "2026-12-26"
 }
